@@ -1,38 +1,23 @@
-Hi there, I'm Pragya Agrekar 👋
+# Hi 👋, I'm Pragya Agrekar
 
-B.Tech CSE Student | K.R. Mangalam University, Gurugram
+### B.Tech CSE Student | Python | Linux | Git | Aspiring Developer
 
-I am a Computer Science student interested in learning programming, Linux, and Git & GitHub. Currently, I am learning how to build projects and improve my coding skills.
+I am a B.Tech Computer Science student at K.R. Mangalam University, Gurugram. Currently learning Python, Linux, Git/GitHub, and Shell Scripting.
 
-### 🌱 Currently Learning
-- Python
-- C Programming
-- Linux & Git
-- GitHub
+- 🔭 I’m currently working on: Semester 1 Lab Projects (CSE103)
+- 🌱 I’m currently learning: Python, Linux, Shell Scripting, Git/GitHub
+- 🎯 2026 Goals: Build strong fundamentals + complete lab projects with clean documentation
+- 📫 How to reach me: pragyaagrekar904@gmail.com
 
-### 🛠️ Skills
-- Python
-- C
-- HTML & CSS (Basic)
-- Git & GitHub
+### Connect with me:
+- LinkedIn: https://www.linkedin.com/in/pragya-agrekar-94a796430/
+- GitHub: https://github.com/pragyaagrekar904
 
-### 📫 How to reach me
-- Email: pragyaagrekar904@gmail.com
+### 🛠️ Languages and Tools
+Python | Linux | Git | GitHub | VS Code
 
-### ✨ Fun Fact
-I love learning new technologies and building small projects.
+### 📌 Featured Projects
+- **my-first-project** - My first repo with Branch, PR & Merge practice
 
-<!--
-**pragyaagrekar904/pragyaagrekar904** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 GitHub Stats
+[Pragya's GitHub stats](https://github-readme-stats.vercel.app/api?username=pragyaagrekar904&show_icons=true&theme=default)
