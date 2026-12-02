@@ -1,23 +1,24 @@
-# Hi 👋, I'm Pragya Agrekar
+# Hi, I am Pragya Agrekar!
 
-### B.Tech CSE Student | Python | Linux | Git | Aspiring Developer
+## About Me
+- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2024-28)
+- Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
+- Interested in: Full-Stack Development
 
-I am a B.Tech Computer Science student at K.R. Mangalam University, Gurugram. Currently learning Python, Linux, Git/GitHub, and Shell Scripting.
+## Technical Skills
+| Category | Technologies |
+| --- | --- |
+| Languages | Python (Beginner), Bash / Shell Scripting |
+| Tools | Git, GitHub, VS Code, Linux Terminal, Postman |
+| Concepts | File Systems, Process Management, REST APIs, Markdown |
 
-- 🔭 I’m currently working on: Semester 1 Lab Projects (CSE103)
-- 🌱 I’m currently learning: Python, Linux, Shell Scripting, Git/GitHub
-- 🎯 2026 Goals: Build strong fundamentals + complete lab projects with clean documentation
-- 📫 How to reach me: pragyaagrekar904@gmail.com
+## Featured Projects
+- [CSE103 Lab — LAB 3](https://github.com/pragyaagrekar904/my-first-project)
+Git workflows, API interaction, and Markdown documentation
 
-### Connect with me:
-- LinkedIn: https://www.linkedin.com/in/pragya-agrekar-94a796430/
-- GitHub: https://github.com/pragyaagrekar904
+## Currently Working On
+- Semester 1 lab projects and building daily problem-solving habits
 
-### 🛠️ Languages and Tools
-Python | Linux | Git | GitHub | VS Code
-
-### 📌 Featured Projects
-- **my-first-project** - My first repo with Branch, PR & Merge practice
-
-### 📊 GitHub Stats
-[Pragya's GitHub stats](https://github-readme-stats.vercel.app/api?username=pragyaagrekar904&show_icons=true&theme=default)
+## Connect With Me
+- LinkedIn : https://www.linkedin.com/in/pragya-agrekar-94a796430/
+- Email : pragyaagrekar904@gmail.com
